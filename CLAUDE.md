@@ -22,11 +22,11 @@ the folder. Deployed to Cloudflare Pages.
 
 ## Dictionaries — single source of truth
 
-Canonical JSON lives in **`~/Documents/languages/`**, shared with Code Talker.
+Canonical JSON lives in **`~/Projects/languages/`**, shared with Code Talker.
 Never hand-edit the copies in this repo. After changing a dictionary:
 
 ```bash
-node ~/Documents/languages/generate-fpg-dictionaries.js
+node ~/Projects/languages/generate-fpg-dictionaries.js
 ```
 
 Dictionary JSON shape is `{ meta: {...}, entries: {...} }` — the vocabulary is
@@ -69,7 +69,7 @@ check determinism/scoring, then confirm in a real browser. A sanity check:
 ```bash
 node -e 'global.window={};const fs=require("fs");
 new Function(fs.readFileSync("fiendish-puzzle-gen/js/coiner.js","utf8"))();
-const C=window.FPG_Coiner, d=require(process.env.HOME+"/Documents/languages/klingon_en.json");
+const C=window.FPG_Coiner, d=require(process.env.HOME+"/Projects/languages/klingon_en.json");
 const w=Object.values(d.entries).flatMap(v=>typeof v==="string"?[v]:[]);
 const m=C.train(w,2); console.log(C.score(m,"tlhIngan"), C.score(m,"zzzxqw"));'
 # native word should score near -0.5, alien string near -14
@@ -78,4 +78,4 @@ const m=C.train(w,2); console.log(C.score(m,"tlhIngan"), C.score(m,"zzzxqw"));'
 ## Not committed on purpose
 
 `Thieves-Cant/` is ~73 MB of JPEG reference scans, already transcribed into
-`~/Documents/languages/thieves_cant.json`. It is gitignored. Do not add it.
+`~/Projects/languages/thieves_cant.json`. It is gitignored. Do not add it.

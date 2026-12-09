@@ -2,7 +2,7 @@
 .netlify
 
 # Reference scans for the Thieves' Cant lexicon (~73 MB of JPEGs).
-# The vocabulary these were transcribed into lives in ~/Documents/languages/
+# The vocabulary these were transcribed into lives in ~/Projects/languages/
 # as thieves_cant.json / old_thieves_cant_en.json, so the images are source
 # material rather than build input. Committing them would bloat every future
 # clone permanently.
