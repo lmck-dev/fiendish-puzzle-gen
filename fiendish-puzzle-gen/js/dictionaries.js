@@ -2,8 +2,8 @@
    Fiendish Puzzle Gen — Fictional Language Dictionaries
 
    AUTO-GENERATED — do not edit by hand.
-   Source: /Documents/languages/*.json
-   Regenerate: node /Documents/languages/generate-fpg-dictionaries.js
+   Source: ~/Projects/languages/*.json
+   Regenerate: node ~/Projects/languages/generate-fpg-dictionaries.js
 
    Languages:
 //   Klingon          1321 entries
