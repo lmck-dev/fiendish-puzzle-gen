@@ -1,10 +1,10 @@
 # Fiendish Puzzle Gen — Claude Instructions
 
-A puzzle **setter** (the solver is a separate project, `~/Documents/Code Talker/`).
+A puzzle **setter** (the solver is a separate project, `~/Projects/_archive/Code Talker/`).
 Static site, no build step, no backend — open the HTML files directly or serve
 the folder. Deployed to Cloudflare Pages.
 
-- **Repo root**: `/home/laughingman/Documents/FPG/` ← note the app lives one
+- **Repo root**: `/home/laughingman/Projects/_archive/FPG/` ← note the app lives one
   level down in `fiendish-puzzle-gen/`, so git paths are
   `fiendish-puzzle-gen/js/...`
 - **Remote**: github.com/lmck-dev/fiendish-puzzle-gen
